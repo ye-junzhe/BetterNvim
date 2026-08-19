@@ -1,3 +1,5 @@
+
+
 <div align="center">
  <h1> BetterNvim </h1>
  <p align="center">
@@ -125,7 +127,7 @@ And the rest of are in the corresponding *.lua file of the plugin
 ```bash
 <leader>e => nvim-tree (g? for help)
 i => Change directory
-I => Chanege to the parent folder
+I => Change to the parent folder
 o => Unfold
 O => Fold
 
